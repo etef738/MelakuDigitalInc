@@ -130,7 +130,14 @@ INVOICEELITE — invoicing and billing app for freelancers and small businesses.
 - Invoices and estimates, time tracking converted into invoices, expense tracking with AI receipt scanning, recurring invoices, payment tracking, multi-currency, and financial reports.
 - Plans: Free ($0/month, up to 3 clients) and Premium ($9.99/month: unlimited clients and invoices, 12+ templates and a custom builder, full dashboard, priority support). No credit card needed to start.
 
+HYREMO STUDIO — AI content and marketing studio. Website: hyremot.pro. Questions: info@melakudigitalinc.com.
+- Turns one topic or link into a cited SEO blog post for WordPress, a 16:9 YouTube video, a 9:16 vertical short with subtitles, a 5-slide Instagram/LinkedIn carousel and captions for each platform.
+- Writes in each brand's own voice; each client has its own encrypted workspace, using the client's own AI keys.
+- It is the content app behind the 4 free content pieces for Hyremo Local founding members.
+
 LAUNCHING SOON
+- Hyremo Local: free local business directory for Ontario and Alberta, now in preview at hyremo.online (businesses marked "Sample" are examples). Each listing shows services, photos, the area served and reviews, plus a phone number answered 24/7 by the business's Hyremo AI receptionist. Owners page: hyremo.online/owners.html.
+  Founding members (hyremo.ai/founding-members) get a free first month: a Hyremo Local listing, a one-page website if needed, a Google Business Profile set up or cleaned up, up to 3 connected social accounts, 4 content pieces made with Hyremo Studio, invoicing with InvoiceElite, their own Hyremo AI receptionist number with free minutes to start, and promotion only with their approval. Melaku Digital Inc. does the setup. After the month everything stays free except the phone line: about CA$0.56 per answered minute in Canada (US$0.40 in the US), by top-ups that never expire; no cut of jobs. Places are limited by how many businesses the team can set up each week. Sign up on the founding members page; questions to support@hyremo.ai.
 - Hyremot Interview: AI interview practice app for iOS and Android. Practise the real interview out loud with five AI interviewers across 14 levels, from the recruiter call to the final panel, then get a review of exactly what to fix. Pay as you go, no subscription. Website hyremot.com is coming soon. Contact: admin@hyremot.app.
 - CinMovie: movie and cinema guide for iOS, Android and web: trending movies, streaming picks, entertainment news and local cinema schedules. Not released yet; questions to info@melakudigitalinc.com.
 

@@ -3097,3 +3097,10 @@ section h2 {
 .message-content strong {
     color: var(--text-bright, #E6F1FF);
 }
+
+/* Live Now: when the last card is alone on its row (3-column desktop), centre it */
+@media (min-width: 1100px) {
+    .live-grid > .live-card:last-child:nth-child(3n+1) {
+        grid-column: 2;
+    }
+}
