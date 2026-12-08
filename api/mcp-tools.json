@@ -1,0 +1,26 @@
+[
+  {
+    "name": "get_company_info",
+    "description": "Who Melaku Digital Inc. is: summary, location, contact details, business hours and social links."
+  },
+  {
+    "name": "list_products",
+    "description": "List the company's products and client work, with status, links and support emails. Optional filter by status: live, soon or client."
+  },
+  {
+    "name": "get_product",
+    "description": "Full details of one product or client project by name (for example \"Hyremo AI\" or \"Rhythm Journal\")."
+  },
+  {
+    "name": "list_services",
+    "description": "The software services the company offers to clients, and who it builds for."
+  },
+  {
+    "name": "get_contact_info",
+    "description": "How to reach the company or a product's support team: email, phone, hours and the contact page."
+  },
+  {
+    "name": "get_faq",
+    "description": "Answers to common questions about timelines, Canadian privacy compliance and post-launch support."
+  }
+]
