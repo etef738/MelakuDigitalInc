@@ -3116,3 +3116,25 @@ section h2 {
     color: var(--accent-gold, #D4AF6A);
     text-decoration: underline;
 }
+
+/* About & Contact pages */
+#policy a,
+.contact-support-list a {
+    color: var(--accent-gold, #C5A059);
+}
+
+.contact-support-title {
+    margin-top: 28px;
+}
+
+.contact-support-list {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+body > #contact {
+    padding-top: 140px;
+}

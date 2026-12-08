@@ -1,0 +1,334 @@
+{
+  "company": {
+    "name": "Melaku Digital Inc.",
+    "url": "https://melakudigitalinc.com/",
+    "email": "info@melakudigitalinc.com",
+    "phone": "+1 (647) 799-4462",
+    "phoneE164": "+16477994462",
+    "location": "Toronto, Ontario, Canada",
+    "hours": "Monday to Friday, 9:00 AM to 5:00 PM Eastern Time",
+    "about": "Melaku Digital Inc. is a privately owned Canadian technology company based in Toronto, Ontario. We build software for clients (websites, web applications, AI agents and automation, and mobile apps) and run products of our own. We take on direct projects and subcontracted work for clients worldwide, and design to Canada's privacy law (PIPEDA).",
+    "social": {
+      "LinkedIn": "https://www.linkedin.com/in/etefworkie-melaku-a902a7146/",
+      "Facebook": "https://www.facebook.com/melakunet/",
+      "Instagram": "https://www.instagram.com/melakudigital/",
+      "X": "https://x.com/ArtGizie75405",
+      "GitHub": "https://github.com/melaku-digital-inc"
+    }
+  },
+  "services": [
+    {
+      "name": "Web Development",
+      "description": "Corporate websites, platform websites, custom front-end and back-end systems."
+    },
+    {
+      "name": "Web Application Development",
+      "description": "SaaS platforms, secure dashboards, subscription-based web applications."
+    },
+    {
+      "name": "AI Agent & Automation Development",
+      "description": "Custom AI agents, workflow automation, AI-assisted systems for productivity and engagement."
+    },
+    {
+      "name": "Software Architecture & Systems Design",
+      "description": "System planning, API integration, scalable cloud-ready architectures."
+    },
+    {
+      "name": "Mobile Application Development",
+      "description": "iOS and Android development via partner networks, cross-platform solutions."
+    },
+    {
+      "name": "Technical Consulting & Support",
+      "description": "System audits, technical documentation, deployment and optimization support."
+    }
+  ],
+  "whoWeBuildFor": [
+    {
+      "name": "Technology Startups",
+      "description": "From idea to launched product. We scope the first version, build it, and stay on as your engineering team as you grow."
+    },
+    {
+      "name": "Agencies & SaaS Companies",
+      "description": "Extra engineering capacity under your brand. We work inside your tools and process as a white-label or subcontract team."
+    },
+    {
+      "name": "Small & Local Businesses",
+      "description": "A website that brings in customers and an AI receptionist that answers the phone, so owners can focus on the work. Clients include Damot Auto."
+    },
+    {
+      "name": "Education & Personal Productivity",
+      "description": "Tools that help people learn, practise and stay organised: the same thinking behind our own apps, Rhythm Journal and Hyremot Interview."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do you handle project timelines and delivery?",
+      "answer": "We operate on a phased delivery model emphasizing thorough requirements gathering and testing. Timelines are established during the initial consultation based on project complexity, ensuring realistic and reliable delivery schedules."
+    },
+    {
+      "question": "Are your systems compliant with Canadian data regulations?",
+      "answer": "Yes. We design to Canada’s privacy law (PIPEDA): collect only the data a system needs, protect what is stored, and keep data on the user’s own device where we can, as Rhythm Journal does."
+    },
+    {
+      "question": "Do you offer post-launch support and maintenance?",
+      "answer": "Absolutely. We view software as a lifecycle. We offer structured maintenance packages to ensure your system remains secure, performant, and adapted to new technological standards."
+    }
+  ],
+  "products": [
+    {
+      "id": "hyremot",
+      "name": "Hyremot",
+      "type": "product",
+      "status": "Live (public beta)",
+      "summary": "AI Job Platform",
+      "description": "AI resume tailoring for ATS, eligibility-aware job matching, and an automated job search.",
+      "features": [
+        "AI Agents",
+        "Resume Tailoring",
+        "Job Matching",
+        "Supabase Auth",
+        "Stripe Billing"
+      ],
+      "links": [
+        {
+          "label": "Visit Site",
+          "url": "https://hyremot.app/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "admin@hyremot.app"
+    },
+    {
+      "id": "hyremot-interview",
+      "name": "Hyremot Interview",
+      "type": "product",
+      "status": "Live on the App Store (iPhone and iPad); Google Play coming soon",
+      "summary": "AI Interview Practice App · iPhone & iPad",
+      "description": "Practise real job interviews out loud with a voice interviewer that asks the questions employers ask, listens to your answers and gives honest, structured feedback. A 14-level path takes you from “Tell me about yourself” to a full panel interview. Your history keeps scores only, not your answers.",
+      "features": [
+        "AI Voice Interviewer",
+        "14-Level Program",
+        "Skills Feedback",
+        "Job-Matched Questions",
+        "iOS & iPadOS"
+      ],
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/app/id6836757053"
+        },
+        {
+          "label": "Website",
+          "url": "https://hyremot.com/"
+        }
+      ],
+      "comingSoon": [
+        "Google Play"
+      ],
+      "support": "admin@hyremot.app"
+    },
+    {
+      "id": "hyremo-ai",
+      "name": "Hyremo AI",
+      "type": "product",
+      "status": "Live",
+      "summary": "AI Receptionist",
+      "description": "Answers your business calls from approved knowledge and takes appointment requests, the first role in an AI workforce.",
+      "features": [
+        "Voice AI",
+        "Knowledge Base",
+        "Calendar Booking",
+        "Email Confirmations",
+        "Owner Alerts",
+        "Usage-Based Billing"
+      ],
+      "links": [
+        {
+          "label": "Visit Site",
+          "url": "https://hyremo.ai/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "support@hyremo.ai"
+    },
+    {
+      "id": "hyremo-studio",
+      "name": "Hyremo Studio",
+      "type": "product",
+      "status": "Live",
+      "summary": "AI Content & Marketing Studio",
+      "description": "Turns one topic or link into a cited SEO blog post for WordPress, a 16:9 YouTube video, a 9:16 vertical short with subtitles, a 5-slide carousel and captions for each platform, written in your brand’s voice. Each client gets its own encrypted workspace.",
+      "features": [
+        "AI Content Agents",
+        "SEO Blog Posts",
+        "Video & Shorts",
+        "Carousels",
+        "Brand Voice",
+        "Multi-Client Workspaces"
+      ],
+      "links": [
+        {
+          "label": "Visit Site",
+          "url": "https://www.hyremot.pro/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "info@melakudigitalinc.com"
+    },
+    {
+      "id": "heartscene",
+      "name": "HeartScene",
+      "type": "product",
+      "status": "Live (closed beta, adults 18+)",
+      "summary": "AI Companion Platform",
+      "description": "Chat, play, learn and laugh with AI companions: study buddies, comedians and debate partners. 18+.",
+      "features": [
+        "AI Companion",
+        "Voice Chat",
+        "Image Generation",
+        "Privacy & Safety",
+        "Mobile App"
+      ],
+      "links": [
+        {
+          "label": "Visit Site",
+          "url": "https://heartscene.netlify.app/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "support@heartscene.app"
+    },
+    {
+      "id": "rhythm-journal",
+      "name": "Rhythm Journal",
+      "type": "product",
+      "status": "Live on the App Store (iPhone and iPad); Google Play coming soon",
+      "summary": "Private iOS Journal",
+      "description": "Journal, draw and record lectures with on-device transcription. No account and no servers of ours: your journal stays on your device, or in your own iCloud if you choose. Optional AI reflections, only if you turn them on, send selected text to an AI provider.",
+      "features": [
+        "iOS Development",
+        "On-Device AI",
+        "CloudKit",
+        "Privacy Architecture",
+        "Swift"
+      ],
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/ca/app/rhythm-journal/id6794914551"
+        },
+        {
+          "label": "Website",
+          "url": "https://rhythmjournal.app/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "admin@rhythmjournal.app"
+    },
+    {
+      "id": "invoiceelite",
+      "name": "InvoiceElite",
+      "type": "product",
+      "status": "Live",
+      "summary": "Invoicing & Billing App",
+      "description": "Invoices, estimates and recurring billing for freelancers and small businesses, with expense tracking, receipt scanning and profit & loss reports. Your data stays on your device.",
+      "features": [
+        "Invoices & Estimates",
+        "Recurring Billing",
+        "Receipt OCR",
+        "Time Tracking",
+        "Offline-First PWA",
+        "4 Languages"
+      ],
+      "links": [
+        {
+          "label": "Visit Site",
+          "url": "https://invoiceelite.netlify.app/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "support@invoiceelite.com"
+    },
+    {
+      "id": "damot-auto",
+      "name": "Damot Auto",
+      "type": "client-work",
+      "status": "Client project (live website)",
+      "summary": "Client Website",
+      "description": "Logo, website and online presence for an East York auto repair, collision and body shop at O'Connor & Victoria Park.",
+      "features": [
+        "Logo Design",
+        "Responsive Website",
+        "Business Email Setup",
+        "Google Business Profile",
+        "Social Media Setup"
+      ],
+      "links": [
+        {
+          "label": "Visit Site",
+          "url": "https://damotauto.ca/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "admin@damotauto.ca"
+    },
+    {
+      "id": "hyremo-local",
+      "name": "Hyremo Local",
+      "type": "product",
+      "status": "Preview, launching soon",
+      "summary": "Local Business Directory · Ontario & Alberta",
+      "description": "A free directory of local businesses whose phones are always answered. Each listing shows services, photos and reviews, plus a number answered 24/7 by the business’s Hyremo AI receptionist. Founding members get a free first month: listing, website, Google Business Profile, social accounts, 4 content pieces and invoicing, set up by our team.",
+      "features": [
+        "Business Directory",
+        "AI Receptionist",
+        "Google Business Profile",
+        "Website Setup",
+        "Content Promotion"
+      ],
+      "links": [
+        {
+          "label": "See Preview",
+          "url": "https://hyremo.online/"
+        },
+        {
+          "label": "Founding Members",
+          "url": "https://hyremo.ai/founding-members"
+        }
+      ],
+      "comingSoon": [],
+      "support": "support@hyremo.ai"
+    },
+    {
+      "id": "cinmovie",
+      "name": "CinMovie",
+      "type": "product",
+      "status": "Developed, launching soon (not released yet)",
+      "summary": "Movie & Cinema Guide · iOS, Android & Web",
+      "description": "One place for trending movies, what’s popular on streaming platforms, entertainment news and local cinema schedules, with privacy-friendly location.",
+      "features": [
+        "Geolocation API",
+        "Content Aggregation",
+        "Privacy Architecture",
+        "Web Platform",
+        "Local-First Sync"
+      ],
+      "links": [],
+      "comingSoon": [
+        "App Store",
+        "Google Play",
+        "Website"
+      ],
+      "support": "info@melakudigitalinc.com"
+    }
+  ],
+  "pages": {
+    "home": "https://melakudigitalinc.com/",
+    "about": "https://melakudigitalinc.com/about.html",
+    "contact": "https://melakudigitalinc.com/contact.html",
+    "privacy": "https://melakudigitalinc.com/privacy.html",
+    "terms": "https://melakudigitalinc.com/terms.html",
+    "llms": "https://melakudigitalinc.com/llms.txt",
+    "markdown": "https://melakudigitalinc.com/index.md"
+  }
+}

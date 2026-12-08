@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Auto-deployment test - Updated via GitHub webhook -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Melaku Digital Inc. - AI-Powered Enterprise Solutions | Canadian Software Development</title>
@@ -12,20 +11,23 @@
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://melakudigital.com/">
+    <meta property="og:url" content="https://melakudigitalinc.com/">
     <meta property="og:title" content="Melaku Digital Inc. - AI-Powered Enterprise Solutions">
     <meta property="og:description" content="Canadian software company building websites, web apps, AI agents and mobile apps, for clients and as our own products.">
-    <meta property="og:image" content="https://melakudigital.com/assets/og-image.jpg">
+    <meta property="og:image" content="https://melakudigitalinc.com/assets/icons/logo/png/melaku-digital-logo-A-on-dark-512.png">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://melakudigital.com/">
+    <meta property="twitter:url" content="https://melakudigitalinc.com/">
     <meta property="twitter:title" content="Melaku Digital Inc. - AI-Powered Enterprise Solutions">
     <meta property="twitter:description" content="Canadian software company building websites, web apps, AI agents and mobile apps.">
-    <meta property="twitter:image" content="https://melakudigital.com/assets/og-image.jpg">
+    <meta property="twitter:image" content="https://melakudigitalinc.com/assets/icons/logo/png/melaku-digital-logo-A-on-dark-512.png">
     
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://melakudigital.com/">
+    <link rel="canonical" href="https://melakudigitalinc.com/">
+    <link rel="alternate" type="text/markdown" href="/index.md" title="Markdown version">
+    <link rel="describedby" type="text/plain" href="/llms.txt">
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,33 +36,321 @@
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/logo/png/favicon-32.png">
     <link rel="icon" type="image/svg+xml" href="assets/icons/logo/svg/melaku-digital-icon.svg">
     <link rel="apple-touch-icon" href="assets/icons/logo/png/apple-touch-icon.png">
-    <link rel="stylesheet" href="css/style.css?v=20261208a">
+    <link rel="stylesheet" href="css/style.css?v=20261208b">
     
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Melaku Digital Inc.",
-      "url": "https://melakudigital.com",
-      "logo": "https://melakudigital.com/assets/icons/logo/png/melaku-digital-logo-A-on-dark-512.png",
-      "description": "Canadian software company building websites, web applications, AI agents and mobile apps",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "CA"
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "email": "info@melakudigitalinc.com",
-        "telephone": "+1-647-799-4462",
-        "contactType": "Customer Service"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/in/etefworkie-melaku-a902a7146/",
-        "https://www.facebook.com/melakunet/",
-        "https://www.instagram.com/melakudigital/",
-        "https://x.com/ArtGizie75405",
-        "https://github.com/melaku-digital-inc"
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://melakudigitalinc.com/#organization",
+          "name": "Melaku Digital Inc.",
+          "url": "https://melakudigitalinc.com/",
+          "logo": "https://melakudigitalinc.com/assets/icons/logo/png/melaku-digital-logo-A-on-dark-512.png",
+          "description": "Canadian software company building websites, web applications, AI agents and mobile apps for clients, and running products of our own.",
+          "email": "info@melakudigitalinc.com",
+          "telephone": "+1-647-799-4462",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Toronto",
+            "addressRegion": "ON",
+            "addressCountry": "CA"
+          },
+          "areaServed": "Worldwide",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "info@melakudigitalinc.com",
+            "telephone": "+1-647-799-4462",
+            "contactType": "customer service",
+            "areaServed": "Worldwide",
+            "availableLanguage": [
+              "English"
+            ],
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "17:00"
+            }
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/etefworkie-melaku-a902a7146/",
+            "https://www.facebook.com/melakunet/",
+            "https://www.instagram.com/melakudigital/",
+            "https://x.com/ArtGizie75405",
+            "https://github.com/melaku-digital-inc"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Software development services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Web Development",
+                  "description": "Corporate websites, platform websites, custom front-end and back-end systems.",
+                  "provider": {
+                    "@id": "https://melakudigitalinc.com/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Web Application Development",
+                  "description": "SaaS platforms, secure dashboards, subscription-based web applications.",
+                  "provider": {
+                    "@id": "https://melakudigitalinc.com/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI Agent & Automation Development",
+                  "description": "Custom AI agents, workflow automation, AI-assisted systems for productivity and engagement.",
+                  "provider": {
+                    "@id": "https://melakudigitalinc.com/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Software Architecture & Systems Design",
+                  "description": "System planning, API integration, scalable cloud-ready architectures.",
+                  "provider": {
+                    "@id": "https://melakudigitalinc.com/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Mobile Application Development",
+                  "description": "iOS and Android development via partner networks, cross-platform solutions.",
+                  "provider": {
+                    "@id": "https://melakudigitalinc.com/#organization"
+                  }
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Technical Consulting & Support",
+                  "description": "System audits, technical documentation, deployment and optimization support.",
+                  "provider": {
+                    "@id": "https://melakudigitalinc.com/#organization"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://melakudigitalinc.com/#website",
+          "url": "https://melakudigitalinc.com/",
+          "name": "Melaku Digital Inc.",
+          "publisher": {
+            "@id": "https://melakudigitalinc.com/#organization"
+          },
+          "inLanguage": "en-CA"
+        },
+        {
+          "@type": "ItemList",
+          "@id": "https://melakudigitalinc.com/#products",
+          "name": "Products by Melaku Digital Inc.",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Hyremot",
+                "description": "AI resume tailoring for ATS, eligibility-aware job matching, and an automated job search.",
+                "applicationCategory": "BusinessApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://hyremot.app/",
+                "operatingSystem": "Web browser"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "MobileApplication",
+                "name": "Hyremot Interview",
+                "description": "Practise real job interviews out loud with a voice interviewer that asks the questions employers ask, listens to your answers and gives honest, structured feedback. A 14-level path takes you from “Tell me about yourself” to a full panel interview. Your history keeps scores only, not your answers.",
+                "applicationCategory": "EducationalApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://apps.apple.com/app/id6836757053",
+                "operatingSystem": "iOS, iPadOS",
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "CAD"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Hyremo AI",
+                "description": "Answers your business calls from approved knowledge and takes appointment requests, the first role in an AI workforce.",
+                "applicationCategory": "BusinessApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://hyremo.ai/",
+                "operatingSystem": "Web browser"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Hyremo Studio",
+                "description": "Turns one topic or link into a cited SEO blog post for WordPress, a 16:9 YouTube video, a 9:16 vertical short with subtitles, a 5-slide carousel and captions for each platform, written in your brand’s voice. Each client gets its own encrypted workspace.",
+                "applicationCategory": "BusinessApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://www.hyremot.pro/",
+                "operatingSystem": "Web browser"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "WebApplication",
+                "name": "HeartScene",
+                "description": "Chat, play, learn and laugh with AI companions: study buddies, comedians and debate partners. 18+.",
+                "applicationCategory": "EntertainmentApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://heartscene.netlify.app/",
+                "operatingSystem": "Web browser"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "item": {
+                "@type": "MobileApplication",
+                "name": "Rhythm Journal",
+                "description": "Journal, draw and record lectures with on-device transcription. No account and no servers of ours: your journal stays on your device, or in your own iCloud if you choose. Optional AI reflections, only if you turn them on, send selected text to an AI provider.",
+                "applicationCategory": "LifestyleApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://apps.apple.com/ca/app/rhythm-journal/id6794914551",
+                "operatingSystem": "iOS, iPadOS",
+                "offers": {
+                  "@type": "Offer",
+                  "price": "0",
+                  "priceCurrency": "CAD"
+                }
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "item": {
+                "@type": "WebApplication",
+                "name": "InvoiceElite",
+                "description": "Invoices, estimates and recurring billing for freelancers and small businesses, with expense tracking, receipt scanning and profit & loss reports. Your data stays on your device.",
+                "applicationCategory": "FinanceApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://invoiceelite.netlify.app/",
+                "operatingSystem": "Web browser"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "item": {
+                "@type": "WebApplication",
+                "name": "Hyremo Local",
+                "description": "A free directory of local businesses whose phones are always answered. Each listing shows services, photos and reviews, plus a number answered 24/7 by the business’s Hyremo AI receptionist. Founding members get a free first month: listing, website, Google Business Profile, social accounts, 4 content pieces and invoicing, set up by our team.",
+                "applicationCategory": "BusinessApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                },
+                "url": "https://hyremo.online/",
+                "operatingSystem": "Web browser"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "MobileApplication",
+                "name": "CinMovie",
+                "description": "One place for trending movies, what’s popular on streaming platforms, entertainment news and local cinema schedules, with privacy-friendly location.",
+                "applicationCategory": "EntertainmentApplication",
+                "publisher": {
+                  "@id": "https://melakudigitalinc.com/#organization"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://melakudigitalinc.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do you handle project timelines and delivery?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We operate on a phased delivery model emphasizing thorough requirements gathering and testing. Timelines are established during the initial consultation based on project complexity, ensuring realistic and reliable delivery schedules."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are your systems compliant with Canadian data regulations?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We design to Canada’s privacy law (PIPEDA): collect only the data a system needs, protect what is stored, and keep data on the user’s own device where we can, as Rhythm Journal does."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer post-launch support and maintenance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. We view software as a lifecycle. We offer structured maintenance packages to ensure your system remains secure, performant, and adapted to new technological standards."
+              }
+            }
+          ]
+        }
       ]
     }
     </script>
@@ -77,7 +367,7 @@
             <div class="cookie-actions">
                 <button class="cookie-btn cookie-accept" id="cookieAccept">Accept All</button>
                 <button class="cookie-btn cookie-decline" id="cookieDecline">Decline</button>
-                <a href="#" class="cookie-link">Privacy Policy</a>
+                <a href="privacy.html" class="cookie-link">Privacy Policy</a>
             </div>
         </div>
     </div>
@@ -730,21 +1020,21 @@
                     </div>
                 </div>
                 <div class="contact-form-wrapper">
-                    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" toolname="send_inquiry" tooldescription="Fill in a business inquiry to Melaku Digital Inc. (quotes, projects, partnerships). The visitor reviews the message and presses Send Inquiry.">
                         <input type="hidden" name="access_key" value="bb5b2590-16da-45e3-834a-1e0158ff5efd">
                         <input type="hidden" name="subject" value="New Inquiry from melakudigitalinc.com">
                         <input type="hidden" name="redirect" value="https://melakudigitalinc.com/#contact">
                         <div class="form-group">
                             <label for="name">Name</label>
-                            <input type="text" id="name" name="name" required placeholder="Your Name">
+                            <input type="text" id="name" name="name" required placeholder="Your Name" toolparamdescription="Full name of the person sending the inquiry">
                         </div>
                         <div class="form-group">
                             <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com" toolparamdescription="Email address where Melaku Digital Inc. should reply">
                         </div>
                         <div class="form-group">
                             <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required placeholder="How can we assist you?"></textarea>
+                            <textarea id="message" name="message" rows="5" required placeholder="How can we assist you?" toolparamdescription="The inquiry: what the visitor needs, budget or timeline if known"></textarea>
                         </div>
                         <button type="submit" class="cta-button">Send Inquiry</button>
                         <p id="form-status" style="margin-top:12px;display:none;"></p>
@@ -765,12 +1055,15 @@
                 <a href="https://x.com/ArtGizie75405" target="_blank" rel="noopener noreferrer" aria-label="Melaku Digital on X (opens in a new tab)"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.99 0H20.298L13.071 8.26L21.573 19.5H14.883L9.644 12.648L3.65 19.5H0.339L8.147 10.575L0 0H6.853L11.528 6.182L16.99 0ZM15.829 17.52H17.662L5.753 1.76H3.784L15.829 17.52Z" fill="currentColor" stroke="none"></path></svg></a>
             </div>
             <div class="footer-links">
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
                 <a href="privacy.html">Privacy Policy</a>
                 <a href="terms.html">Terms of Use</a>
             </div>
         </div>
     </footer>
     <script src="js/script.js?v=20261115d"></script>
+    <script src="js/webmcp.js?v=20261208a" defer></script>
     <script>
         const form = document.getElementById('contact-form');
         const submitBtn = form.querySelector('button[type="submit"]');

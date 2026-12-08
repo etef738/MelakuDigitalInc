@@ -1,0 +1,47 @@
+# Melaku Digital Inc.
+
+> Melaku Digital Inc. is a privately owned Canadian technology company based in Toronto, Ontario. We build software for clients (websites, web applications, AI agents and automation, and mobile apps) and run products of our own. We take on direct projects and subcontracted work for clients worldwide, and design to Canada's privacy law (PIPEDA).
+
+Contact: info@melakudigitalinc.com · +1 (647) 799-4462 (Monday to Friday, 9:00 AM to 5:00 PM Eastern Time) · Contact form: https://melakudigitalinc.com/contact.html
+
+## Key pages
+
+- [Home (Markdown)](https://melakudigitalinc.com/index.md): services, products, client work, FAQ and contact in one page
+- [About](https://melakudigitalinc.com/about.html): who we are and how we work
+- [Contact](https://melakudigitalinc.com/contact.html): email, phone, hours and the inquiry form
+- [Privacy Policy](https://melakudigitalinc.com/privacy.html)
+- [Terms of Use](https://melakudigitalinc.com/terms.html)
+
+## Services
+
+- **Web Development**: Corporate websites, platform websites, custom front-end and back-end systems.
+- **Web Application Development**: SaaS platforms, secure dashboards, subscription-based web applications.
+- **AI Agent & Automation Development**: Custom AI agents, workflow automation, AI-assisted systems for productivity and engagement.
+- **Software Architecture & Systems Design**: System planning, API integration, scalable cloud-ready architectures.
+- **Mobile Application Development**: iOS and Android development via partner networks, cross-platform solutions.
+- **Technical Consulting & Support**: System audits, technical documentation, deployment and optimization support.
+
+## Products (live)
+
+- [Hyremot](https://hyremot.app/): AI Job Platform. AI resume tailoring for ATS, eligibility-aware job matching, and an automated job search. Status: Live (public beta). Support: admin@hyremot.app
+- [Hyremot Interview](https://apps.apple.com/app/id6836757053): AI Interview Practice App · iPhone & iPad. Practise real job interviews out loud with a voice interviewer that asks the questions employers ask, listens to your answers and gives honest, structured feedback. A 14-level path takes you from “Tell me about yourself” to a full panel interview. Your history keeps scores only, not your answers. Status: Live on the App Store (iPhone and iPad); Google Play coming soon. Support: admin@hyremot.app
+- [Hyremo AI](https://hyremo.ai/): AI Receptionist. Answers your business calls from approved knowledge and takes appointment requests, the first role in an AI workforce. Status: Live. Support: support@hyremo.ai
+- [Hyremo Studio](https://www.hyremot.pro/): AI Content & Marketing Studio. Turns one topic or link into a cited SEO blog post for WordPress, a 16:9 YouTube video, a 9:16 vertical short with subtitles, a 5-slide carousel and captions for each platform, written in your brand’s voice. Each client gets its own encrypted workspace. Status: Live. Support: info@melakudigitalinc.com
+- [HeartScene](https://heartscene.netlify.app/): AI Companion Platform. Chat, play, learn and laugh with AI companions: study buddies, comedians and debate partners. 18+. Status: Live (closed beta, adults 18+). Support: support@heartscene.app
+- [Rhythm Journal](https://apps.apple.com/ca/app/rhythm-journal/id6794914551): Private iOS Journal. Journal, draw and record lectures with on-device transcription. No account and no servers of ours: your journal stays on your device, or in your own iCloud if you choose. Optional AI reflections, only if you turn them on, send selected text to an AI provider. Status: Live on the App Store (iPhone and iPad); Google Play coming soon. Support: admin@rhythmjournal.app
+- [InvoiceElite](https://invoiceelite.netlify.app/): Invoicing & Billing App. Invoices, estimates and recurring billing for freelancers and small businesses, with expense tracking, receipt scanning and profit & loss reports. Your data stays on your device. Status: Live. Support: support@invoiceelite.com
+
+## Launching soon
+
+- Hyremo Local: Local Business Directory · Ontario & Alberta. A free directory of local businesses whose phones are always answered. Each listing shows services, photos and reviews, plus a number answered 24/7 by the business’s Hyremo AI receptionist. Founding members get a free first month: listing, website, Google Business Profile, social accounts, 4 content pieces and invoicing, set up by our team. Status: Preview, launching soon. Link: https://hyremo.online/
+- CinMovie: Movie & Cinema Guide · iOS, Android & Web. One place for trending movies, what’s popular on streaming platforms, entertainment news and local cinema schedules, with privacy-friendly location. Status: Developed, launching soon (not released yet).
+
+## Client work
+
+- [Damot Auto](https://damotauto.ca/): Logo, website and online presence for an East York auto repair, collision and body shop at O'Connor & Victoria Park.
+
+## For agents
+
+- MCP server (read-only tools: company info, products, services, contact): https://melakudigitalinc.com/mcp (Streamable HTTP). Server card: https://melakudigitalinc.com/.well-known/mcp/server-card.json
+- Markdown version of the homepage: send `Accept: text/markdown` to https://melakudigitalinc.com/ or open https://melakudigitalinc.com/index.md
+- Sitemap: https://melakudigitalinc.com/sitemap.xml

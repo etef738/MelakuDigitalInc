@@ -1,0 +1,59 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "com.melakudigitalinc/website",
+  "title": "Melaku Digital Inc.",
+  "version": "1.0.0",
+  "description": "Read-only facts about Melaku Digital Inc., a Canadian software company: its services, its own products (Hyremo AI, Hyremot, Rhythm Journal and more), client work, FAQ and contact details.",
+  "websiteUrl": "https://melakudigitalinc.com/",
+  "icons": [
+    {
+      "src": "https://melakudigitalinc.com/assets/icons/logo/png/melaku-digital-logo-A-on-dark-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://melakudigitalinc.com/mcp",
+      "supportedProtocolVersions": [
+        "2025-11-25",
+        "2025-06-18",
+        "2025-03-26"
+      ]
+    }
+  ],
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_company_info",
+      "description": "Who Melaku Digital Inc. is: summary, location, contact details, business hours and social links."
+    },
+    {
+      "name": "list_products",
+      "description": "List the company's products and client work, with status, links and support emails. Optional filter by status: live, soon or client."
+    },
+    {
+      "name": "get_product",
+      "description": "Full details of one product or client project by name (for example \"Hyremo AI\" or \"Rhythm Journal\")."
+    },
+    {
+      "name": "list_services",
+      "description": "The software services the company offers to clients, and who it builds for."
+    },
+    {
+      "name": "get_contact_info",
+      "description": "How to reach the company or a product's support team: email, phone, hours and the contact page."
+    },
+    {
+      "name": "get_faq",
+      "description": "Answers to common questions about timelines, Canadian privacy compliance and post-launch support."
+    }
+  ]
+}
