@@ -256,3 +256,19 @@
     .g-cube .top { transform: rotateX(90deg) translateZ(36px); } .g-cube .bottom { transform: rotateX(-90deg) translateZ(36px); }
     .g-shadow { bottom: -26px; }
 }
+
+/* Paused while off screen (set by blog.js) */
+.g-diagram.offscreen .dg-flow,
+.x-card.offscreen::before,
+.x-card.offscreen .x-wave { animation-play-state: paused; }
+
+/* Homepage Guides cards: keep the tilt when hovered (style.css also sets a hover transform) */
+.guide-card.tilt:hover { transform: perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-3px); }
+
+/* Reduced motion must win over the more specific hover/zoom rules above */
+@media (prefers-reduced-motion: reduce) {
+    .blog-card .cover img, .guide-card .cover img, .x-card .x-media img, .x-art .x-appicon, .x-art .ico, .tilt { transition: none !important; }
+    .blog-card:hover .cover img, .guide-card:hover .cover img, .x-card:hover .x-media img,
+    .x-card:hover .x-art .x-appicon, .x-card:hover .x-art .ico { transform: none !important; }
+    .tilt, .tilt:hover, .guide-card.tilt:hover { transform: none !important; }
+}

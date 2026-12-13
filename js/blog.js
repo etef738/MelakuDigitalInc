@@ -25,6 +25,15 @@
         }).observe(hero);
     }
 
+    // Pause looping animations (diagram flows, card borders, sound waves) while off screen.
+    var loopers = document.querySelectorAll('.g-diagram, .x-card');
+    if ('IntersectionObserver' in window) {
+        var lo = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) { e.target.classList.toggle('offscreen', !e.isIntersecting); });
+        });
+        loopers.forEach(function (el) { el.classList.add('offscreen'); lo.observe(el); });
+    }
+
     // 3D tilt that follows the pointer (mouse and pen only, not touch).
     if (reduce || !window.matchMedia('(hover: hover) and (pointer: fine)').matches) { return; }
     document.querySelectorAll('.tilt').forEach(function (card) {
