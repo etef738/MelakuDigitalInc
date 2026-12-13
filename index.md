@@ -124,6 +124,14 @@ Link: [Visit Site](https://damotauto.ca/)
 - **Small & Local Businesses**: A website that brings in customers and an AI receptionist that answers the phone, so owners can focus on the work. Clients include Damot Auto.
 - **Education & Personal Productivity**: Tools that help people learn, practise and stay organised: the same thinking behind our own apps, Rhythm Journal and Hyremot Interview.
 
+## Guides & insights
+
+- [AI Receptionist for Small Businesses: What It Does, What It Costs, and How to Start](https://melakudigitalinc.com/blog/ai-receptionist-for-small-business.html): What an AI receptionist does for a small business in Canada, how pay-per-minute pricing works, what it should never do, and how to set one up in a week.
+- [Small Business Automation in Canada: 5 Workflows to Automate First](https://melakudigitalinc.com/blog/small-business-automation-canada.html): Five practical automations for Canadian small businesses: lead capture, welcome emails, follow-ups, social content and invoicing reminders, plus how to stay within CASL.
+- [Building a PIPEDA-Compliant App in Canada: A Practical Checklist](https://melakudigitalinc.com/blog/pipeda-compliant-app-development-canada.html): A practical checklist for building web and mobile apps that respect Canada’s privacy law (PIPEDA): the 10 fair information principles, breach rules, and what Bill C-36 may change.
+
+All articles: https://melakudigitalinc.com/blog/
+
 ## FAQ
 
 **How do you handle project timelines and delivery?**

@@ -23,7 +23,7 @@ DirectoryIndex index.html
 <IfModule mod_headers.c>
     # Advertise the agent-friendly versions on every page (RFC 8288 Link header).
     <FilesMatch "\.(html|md)$">
-        Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+        Header always set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
         Header always merge Vary Accept
     </FilesMatch>
 
