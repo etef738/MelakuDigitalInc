@@ -1,0 +1,6 @@
+# Blog pages have no Markdown version: advertise only the site-wide agent resources.
+<IfModule mod_headers.c>
+    <FilesMatch "\.html$">
+        Header always set Link '</llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
+    </FilesMatch>
+</IfModule>
