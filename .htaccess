@@ -21,10 +21,14 @@ DirectoryIndex index.html
 </IfModule>
 
 <IfModule mod_headers.c>
-    # Advertise the agent-friendly versions on every page (RFC 8288 Link header).
+    # RFC 8288 Link header. Every page points agents at llms.txt, the sitemap and the MCP server card.
     <FilesMatch "\.(html|md)$">
-        Header always set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
+        Header always set Link '</llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
         Header always merge Vary Accept
+    </FilesMatch>
+    # Only the homepage has a Markdown version (index.md). blog/.htaccess resets this for blog/index.html.
+    <FilesMatch "^index\.(html|md)$">
+        Header always set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown", </sitemap.xml>; rel="sitemap"; type="application/xml", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
     </FilesMatch>
 
     # Agent discovery files can be read from any origin.
