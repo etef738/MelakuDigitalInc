@@ -9,6 +9,7 @@ Contact: info@melakudigitalinc.com · +1 (647) 799-4462 (Monday to Friday, 9:00 
 - [Home (Markdown)](https://melakudigitalinc.com/index.md): services, products, client work, FAQ and contact in one page
 - [About](https://melakudigitalinc.com/about.html): who we are and how we work
 - [Contact](https://melakudigitalinc.com/contact.html): email, phone, hours and the inquiry form
+- [AI receptionist for auto repair & collision shops](https://melakudigitalinc.com/ai-receptionist-auto-repair.html): how Hyremo AI handles a shop's calls, what works today and what is planned (text confirmations and reminders await SMS provider approval), and how to book a free call-flow review
 - [Privacy Policy](https://melakudigitalinc.com/privacy.html)
 - [Terms of Use](https://melakudigitalinc.com/terms.html)
 

@@ -272,3 +272,59 @@
     .x-card:hover .x-art .x-appicon, .x-card:hover .x-art .ico { transform: none !important; }
     .tilt, .tilt:hover, .guide-card.tilt:hover { transform: none !important; }
 }
+
+/* ---------- Landing page: AI receptionist for auto shops ---------- */
+.lp .lp-lead { font-size: 19px; line-height: 1.65; color: var(--text-bright, #E6F1FF); max-width: 760px; margin: 0 0 24px; }
+.lp .lp-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin: 0 0 22px; }
+.lp .lp-ghost { display: inline-block; padding: 16px 26px; border: 1px solid rgba(255,255,255,.25); color: #E6F1FF; text-decoration: none; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; font-size: 13px; transition: background .2s, color .2s; }
+.lp .lp-ghost:hover { background: rgba(197,160,89,.12); color: #fff; }
+.lp .lp-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0 0 40px; }
+.lp .lp-chips li { padding: 7px 14px; border-radius: 999px; background: rgba(63,224,208,.09); border: 1px solid rgba(63,224,208,.35); color: #BFF5EE; font-size: 14px; }
+.lp .lp-section { margin: 56px 0; scroll-margin-top: 90px; }
+.lp .lp-h2 { font-family: "Permanent Marker", "Space Grotesk", sans-serif; color: #C5A059; font-size: clamp(26px, 4vw, 34px); font-weight: 400; margin: 0 0 26px; padding-bottom: 14px; text-align: left; }
+.lp .lp-steps { counter-reset: lp; list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 14px; }
+.lp .lp-steps li { counter-increment: lp; position: relative; padding: 16px 18px 16px 64px; background: #0F1830; border: 1px solid rgba(255,255,255,.08); border-radius: 14px; color: #C9D1EA; line-height: 1.6; }
+.lp .lp-steps li::before { content: counter(lp); position: absolute; left: 16px; top: 14px; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-family: 'Rubik Spray Paint', 'Permanent Marker', sans-serif; font-size: 20px; color: #0A0F1E; background: linear-gradient(135deg, #FF7A1A, #FFD54F); }
+.lp .lp-steps strong { color: #fff; }
+.lp .lp-status { display: grid; gap: 18px; }
+@media (min-width: 760px) { .lp .lp-status { grid-template-columns: 1.15fr 1fr; } }
+.lp .lp-card { border-radius: 18px; padding: 24px; background: #0F1830; border: 1px solid rgba(255,255,255,.08); }
+.lp .lp-card.live { border-color: rgba(63,224,208,.45); box-shadow: 0 0 0 1px rgba(63,224,208,.12) inset; }
+.lp .lp-card.soon { border: 2px dashed rgba(138,147,176,.55); background: rgba(15,24,48,.55); }
+.lp .lp-badge { display: inline-block; font-size: 13px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; padding: 5px 12px; border-radius: 999px; margin-bottom: 14px; }
+.lp .live .lp-badge { background: rgba(63,224,208,.15); color: #3FE0D0; }
+.lp .soon .lp-badge { background: rgba(138,147,176,.15); color: #C9D1EA; }
+.lp .lp-card ul { margin: 0; padding-left: 20px; color: #C9D1EA; line-height: 1.7; }
+.lp .soon ul { color: #A5AECB; }
+.lp .lp-note { margin: 14px 0 0; font-size: 14px; color: #A5AECB; }
+.lp .lp-rules { display: grid; gap: 18px; }
+@media (min-width: 760px) { .lp .lp-rules { grid-template-columns: 1fr 1fr; } }
+.lp .lp-rules > div { background: #0F1830; border-radius: 16px; padding: 22px; border-top: 4px solid #3FE0D0; }
+.lp .lp-rules > div + div { border-top-color: #FF7A1A; }
+.lp .lp-rules h3 { margin: 0 0 10px; color: #fff; font-family: 'Space Grotesk', sans-serif; }
+.lp .lp-rules ul { margin: 0; padding-left: 20px; color: #C9D1EA; line-height: 1.7; }
+.lp .lp-small { font-size: 14px; color: #A5AECB; margin-top: 16px; }
+.lp .lp-service { display: grid; gap: 16px; }
+@media (min-width: 700px) { .lp .lp-service { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1040px) { .lp .lp-service { grid-template-columns: repeat(4, 1fr); } }
+.lp .lp-svc { position: relative; background: #0F1830; border: 1px solid rgba(255,255,255,.08); border-radius: 16px; padding: 22px; overflow: hidden; }
+.lp .lp-svc h3 { margin: 6px 0 8px; color: #fff; font-family: 'Space Grotesk', sans-serif; font-size: 19px; }
+.lp .lp-svc p { margin: 0; color: #C9D1EA; font-size: 15px; line-height: 1.6; }
+.lp .lp-num { font-family: 'Rubik Spray Paint', 'Permanent Marker', sans-serif; font-size: 34px; background: linear-gradient(135deg, #FF7A1A, #3FE0D0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.lp .lp-faq details { background: #0F1830; border: 1px solid rgba(255,255,255,.08); border-radius: 14px; padding: 4px 20px; margin-bottom: 10px; }
+.lp .lp-faq summary { cursor: pointer; padding: 14px 0; color: #fff; font-weight: 600; }
+.lp .lp-faq details p { color: #C9D1EA; margin: 0 0 16px; line-height: 1.65; }
+.lp .lp-form-box { background: linear-gradient(160deg, rgba(255,122,26,.10), rgba(63,224,208,.08)); border: 1px solid rgba(197,160,89,.35); border-radius: 22px; padding: clamp(20px, 4vw, 36px); }
+.lp .lp-form-box > p { color: #C9D1EA; }
+.lp .lp-form { margin: 8px 0 0; }
+.lp section.lp-section { padding: 0; }
+.lp .lp-section p, .lp .lp-lead, .lp .lp-form p { margin-left: 0; margin-right: 0; }
+.lp .lp-small, .lp .lp-form-box > p { max-width: none; }
+.lp .lp-grid2 { display: grid; gap: 0 18px; }
+@media (min-width: 700px) { .lp .lp-grid2 { grid-template-columns: 1fr 1fr; } }
+.lp .lp-opt { font-weight: 400; color: #8A93B0; }
+.lp .lp-hp { position: absolute; left: -9999px; }
+.lp .lp-thanks { background: rgba(63,224,208,.12); border: 1px solid rgba(63,224,208,.5); color: #BFF5EE; padding: 14px 18px; border-radius: 12px; }
+.lp .lp-form-box button.cta-button { cursor: pointer; font-family: inherit; margin-top: 6px; }
+@media (max-width: 640px) { .lp .g-diagram { overflow-x: auto; -webkit-overflow-scrolling: touch; } .lp .g-diagram svg { min-width: 640px; } .lp .g-diagram figcaption { position: sticky; left: 0; } }
+.lp section.lp-form-box { padding: clamp(20px, 4vw, 36px); }
