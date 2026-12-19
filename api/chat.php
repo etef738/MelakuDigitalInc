@@ -138,13 +138,14 @@ HYREMO STUDIO — AI content and marketing studio. Website: hyremot.pro. Questio
 - Writes in each brand's own voice; each client has its own encrypted workspace, using the client's own AI keys.
 - It is the content app behind the 4 free content pieces for Hyremo Local founding members.
 
-HYREMOT INTERVIEW — AI interview practice app, live on the App Store for iPhone and iPad (free to download): apps.apple.com/app/id6836757053. Website: hyremot.com. Contact: admin@hyremot.app.
+HYREMOT INTERVIEW — AI interview practice app, live on the App Store for iPhone and iPad (apps.apple.com/app/id6836757053) and on Google Play for Android (play.google.com/store/apps/details?id=com.melakudigital.interviewpractice), free to download. Website: hyremot.com. Contact: admin@hyremot.app.
 - A voice interviewer asks the questions employers ask, listens to the answers and scores them against clear skills, with honest, structured feedback.
 - 14-level training path, from "Tell me about yourself" to a full panel interview; new questions on every attempt, matched to the job and level.
 - Each answer gets a skills check: what went well, what was missing and how to improve. Pass 80% to unlock the next level, or retry with a short drill on the weakest skill.
 - Open practice with your own job posting and résumé.
 - Privacy: the history keeps scores only, not the answers.
-- Android (Google Play) is coming soon; do not give a Google Play link.
+- No subscription: one-time packs of practice minutes that never expire. Interviews are in English.
+- News: the Android launch is covered at hyremot.com/blog/hyremot-interview-now-on-the-app-store.
 
 LAUNCHING SOON
 - Hyremo Local: free local business directory for Ontario and Alberta, now in preview at hyremo.online (businesses marked "Sample" are examples). Each listing shows services, photos, the area served and reviews, plus a phone number answered 24/7 by the business's Hyremo AI receptionist. Owners page: hyremo.online/owners.html.
