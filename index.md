@@ -31,13 +31,13 @@ Links: [Visit Site](https://hyremot.app/) · Support: admin@hyremot.app
 
 ### Hyremot Interview
 
-*AI Interview Practice App · iPhone & iPad* · Status: Live on the App Store (iPhone and iPad); Google Play coming soon
+*AI Interview Practice App · iPhone, iPad & Android* · Status: Live on the App Store (iPhone and iPad) and Google Play (Android)
 
 Practise real job interviews out loud with a voice interviewer that asks the questions employers ask, listens to your answers and gives honest, structured feedback. A 14-level path takes you from “Tell me about yourself” to a full panel interview. Your history keeps scores only, not your answers.
 
-Features: AI Voice Interviewer, 14-Level Program, Skills Feedback, Job-Matched Questions, iOS & iPadOS
+Features: AI Voice Interviewer, 14-Level Program, Skills Feedback, Job-Matched Questions, iOS & Android
 
-Links: [App Store](https://apps.apple.com/app/id6836757053), [Website](https://hyremot.com/) · Coming soon: Google Play · Support: admin@hyremot.app
+Links: [App Store](https://apps.apple.com/app/id6836757053), [Google Play](https://play.google.com/store/apps/details?id=com.melakudigital.interviewpractice&referrer=utm_source%3Dmelakudigitalinc.com%26utm_medium%3Dreferral%26utm_campaign%3Dcompany-site), [Website](https://hyremot.com/) · Support: admin@hyremot.app
 
 ### Hyremo AI
 
@@ -126,7 +126,7 @@ Link: [Visit Site](https://damotauto.ca/)
 
 ## Guides & insights
 
-- [Hyremot Interview Is Live: Practise Job Interviews Out Loud with AI on iPhone](https://melakudigitalinc.com/blog/hyremot-interview-ai-interview-practice-app.html): Hyremot Interview, our AI interview practice app, is now on the App Store: five AI interviewers, 1,128 job titles in 12 fields, 14 levels and a clear review after every interview.
+- [Hyremot Interview Is Live on iPhone and Android: Practise Job Interviews Out Loud with AI](https://melakudigitalinc.com/blog/hyremot-interview-ai-interview-practice-app.html): Hyremot Interview, our AI interview practice app, is now on the App Store and Google Play: five AI interviewers, 1,128 job titles in 12 fields, 14 levels and a clear review after every interview.
 - [AI Receptionist for Small Businesses: What It Does, What It Costs, and How to Start](https://melakudigitalinc.com/blog/ai-receptionist-for-small-business.html): What an AI receptionist does for a small business in Canada, how pay-per-minute pricing works, what it should never do, and how to set one up in a week.
 - [Small Business Automation in Canada: 5 Workflows to Automate First](https://melakudigitalinc.com/blog/small-business-automation-canada.html): Five practical automations for Canadian small businesses: lead capture, welcome emails, follow-ups, social content and invoicing reminders, plus how to stay within CASL.
 - [Building a PIPEDA-Compliant App in Canada: A Practical Checklist](https://melakudigitalinc.com/blog/pipeda-compliant-app-development-canada.html): A practical checklist for building web and mobile apps that respect Canada’s privacy law (PIPEDA): the 10 fair information principles, breach rules, and what Bill C-36 may change.

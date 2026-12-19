@@ -110,8 +110,11 @@ HYREMOT — AI job platform. Website: hyremot.app. Support and feedback: admin@h
 HYREMO AI — AI receptionist for businesses. Website: hyremo.ai. Support: support@hyremo.ai. Formerly called Verbaline.
 - Answers business calls with the business name, explains services only from what the owner has approved (learned from the website, documents and the owner's answers), and takes appointment requests.
 - Scheduling: connects to Google Calendar or Calendly, never double-books, syncs changes both ways; Outlook is coming.
-- Sends booking confirmations and reminders by email (text messages coming soon), and alerts the owner by email and text when someone books or asks for a call back.
-- Dashboard with call summaries, appointments, messages, reminders and spending.
+- Emails the caller a confirmation, and notifies the owner on their registered phone, by email and in their Hyremo account when someone books or asks for a call back.
+- Not available yet: text-message confirmations, caller phone verification by text and optional appointment reminders. They are waiting on approval from the SMS provider; never say they work today or give a date.
+- Hands calls it should not handle (estimates, complaints, anything urgent or not covered by approved information) to the owner, and tells callers it is an AI assistant.
+- Dashboard with call summaries, appointments, messages and spending.
+- Auto repair and collision shops: Melaku Digital sets Hyremo AI up around the shop's call flow and supports it monthly; free call-flow review at https://melakudigitalinc.com/ai-receptionist-auto-repair.html
 - First role of an "AI Workforce": Reception and Scheduling are available now; lead qualification and outbound calls are coming.
 - Pricing: 20 free test minutes, no card needed. No monthly fee, no contract; one-time minute top-ups that never expire (Starter US$25 for 62 min, Popular US$50 for 125 min, Busy US$100 for 250 min, Pro US$250 for 625 min). About CA$0.56 a minute in Canada and US$0.40 in the US, charged by the second, only for answered calls, plus taxes.
 
@@ -135,13 +138,14 @@ HYREMO STUDIO — AI content and marketing studio. Website: hyremot.pro. Questio
 - Writes in each brand's own voice; each client has its own encrypted workspace, using the client's own AI keys.
 - It is the content app behind the 4 free content pieces for Hyremo Local founding members.
 
-HYREMOT INTERVIEW — AI interview practice app, live on the App Store for iPhone and iPad (free to download): apps.apple.com/app/id6836757053. Website: hyremot.com. Contact: admin@hyremot.app.
+HYREMOT INTERVIEW — AI interview practice app, live on the App Store for iPhone and iPad (apps.apple.com/app/id6836757053) and on Google Play for Android (play.google.com/store/apps/details?id=com.melakudigital.interviewpractice), free to download. Website: hyremot.com. Contact: admin@hyremot.app.
 - A voice interviewer asks the questions employers ask, listens to the answers and scores them against clear skills, with honest, structured feedback.
 - 14-level training path, from "Tell me about yourself" to a full panel interview; new questions on every attempt, matched to the job and level.
 - Each answer gets a skills check: what went well, what was missing and how to improve. Pass 80% to unlock the next level, or retry with a short drill on the weakest skill.
 - Open practice with your own job posting and résumé.
 - Privacy: the history keeps scores only, not the answers.
-- Android (Google Play) is coming soon; do not give a Google Play link.
+- No subscription: one-time packs of practice minutes that never expire. Interviews are in English.
+- News: the Android launch is covered at hyremot.com/blog/hyremot-interview-now-on-the-app-store.
 
 LAUNCHING SOON
 - Hyremo Local: free local business directory for Ontario and Alberta, now in preview at hyremo.online (businesses marked "Sample" are examples). Each listing shows services, photos, the area served and reviews, plus a phone number answered 24/7 by the business's Hyremo AI receptionist. Owners page: hyremo.online/owners.html.
