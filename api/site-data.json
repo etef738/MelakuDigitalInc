@@ -227,8 +227,8 @@
       "support": "admin@rhythmjournal.app"
     },
     {
-      "id": "invoiceelite",
-      "name": "InvoiceElite",
+      "id": "hyremo-bill",
+      "name": "Hyremo Bill",
       "type": "product",
       "status": "Live",
       "summary": "Invoicing & Billing App",
@@ -244,11 +244,11 @@
       "links": [
         {
           "label": "Visit Site",
-          "url": "https://invoiceelite.netlify.app/"
+          "url": "https://hyremo.app/"
         }
       ],
       "comingSoon": [],
-      "support": "support@invoiceelite.com"
+      "support": "admin@melakudigitalinc.com"
     },
     {
       "id": "damot-auto",

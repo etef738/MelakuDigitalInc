@@ -79,7 +79,7 @@ Features: iOS Development, On-Device AI, CloudKit, Privacy Architecture, Swift
 
 Links: [App Store](https://apps.apple.com/ca/app/rhythm-journal/id6794914551), [Website](https://rhythmjournal.app/) · Support: admin@rhythmjournal.app
 
-### InvoiceElite
+### Hyremo Bill
 
 *Invoicing & Billing App* · Status: Live
 
@@ -87,7 +87,7 @@ Invoices, estimates and recurring billing for freelancers and small businesses, 
 
 Features: Invoices & Estimates, Recurring Billing, Receipt OCR, Time Tracking, Offline-First PWA, 4 Languages
 
-Links: [Visit Site](https://invoiceelite.netlify.app/) · Support: support@invoiceelite.com
+Links: [Visit Site](https://hyremo.app/) · Support: admin@melakudigitalinc.com
 
 ## Launching soon
 
