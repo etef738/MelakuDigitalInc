@@ -9,13 +9,14 @@ Contact: info@melakudigitalinc.com · +1 (647) 799-4462 (Monday to Friday, 9:00 
 - [Home (Markdown)](https://melakudigitalinc.com/index.md): services, products, client work, FAQ and contact in one page
 - [About](https://melakudigitalinc.com/about.html): who we are and how we work
 - [Contact](https://melakudigitalinc.com/contact.html): email, phone, hours and the inquiry form
+- [AI receptionist for auto repair & collision shops](https://melakudigitalinc.com/ai-receptionist-auto-repair.html): how Hyremo AI handles a shop's calls, what works today and what is planned (text confirmations and reminders await SMS provider approval), and how to book a free call-flow review
 - [Privacy Policy](https://melakudigitalinc.com/privacy.html)
 - [Terms of Use](https://melakudigitalinc.com/terms.html)
 
 ## Blog
 
 - [Blog index](https://melakudigitalinc.com/blog/): practical guides for Canadian businesses
-- [Hyremot Interview Is Live: Practise Job Interviews Out Loud with AI on iPhone](https://melakudigitalinc.com/blog/hyremot-interview-ai-interview-practice-app.html): Hyremot Interview, our AI interview practice app, is now on the App Store: five AI interviewers, 1,128 job titles in 12 fields, 14 levels and a clear review after every interview.
+- [Hyremot Interview Is Live on iPhone and Android: Practise Job Interviews Out Loud with AI](https://melakudigitalinc.com/blog/hyremot-interview-ai-interview-practice-app.html): Hyremot Interview, our AI interview practice app, is now on the App Store and Google Play: five AI interviewers, 1,128 job titles in 12 fields, 14 levels and a clear review after every interview.
 - [AI Receptionist for Small Businesses: What It Does, What It Costs, and How to Start](https://melakudigitalinc.com/blog/ai-receptionist-for-small-business.html): What an AI receptionist does for a small business in Canada, how pay-per-minute pricing works, what it should never do, and how to set one up in a week.
 - [Small Business Automation in Canada: 5 Workflows to Automate First](https://melakudigitalinc.com/blog/small-business-automation-canada.html): Five practical automations for Canadian small businesses: lead capture, welcome emails, follow-ups, social content and invoicing reminders, plus how to stay within CASL.
 - [Building a PIPEDA-Compliant App in Canada: A Practical Checklist](https://melakudigitalinc.com/blog/pipeda-compliant-app-development-canada.html): A practical checklist for building web and mobile apps that respect Canada’s privacy law (PIPEDA): the 10 fair information principles, breach rules, and what Bill C-36 may change.
@@ -32,7 +33,7 @@ Contact: info@melakudigitalinc.com · +1 (647) 799-4462 (Monday to Friday, 9:00 
 ## Products (live)
 
 - [Hyremot](https://hyremot.app/): AI Job Platform. AI resume tailoring for ATS, eligibility-aware job matching, and an automated job search. Status: Live (public beta). Support: admin@hyremot.app
-- [Hyremot Interview](https://apps.apple.com/app/id6836757053): AI Interview Practice App · iPhone & iPad. Practise real job interviews out loud with a voice interviewer that asks the questions employers ask, listens to your answers and gives honest, structured feedback. A 14-level path takes you from “Tell me about yourself” to a full panel interview. Your history keeps scores only, not your answers. Status: Live on the App Store (iPhone and iPad); Google Play coming soon. Support: admin@hyremot.app
+- [Hyremot Interview](https://apps.apple.com/app/id6836757053): AI Interview Practice App · iPhone, iPad & Android ([Google Play](https://play.google.com/store/apps/details?id=com.melakudigital.interviewpractice&referrer=utm_source%3Dmelakudigitalinc.com%26utm_medium%3Dreferral%26utm_campaign%3Dcompany-site)). Practise real job interviews out loud with a voice interviewer that asks the questions employers ask, listens to your answers and gives honest, structured feedback. A 14-level path takes you from “Tell me about yourself” to a full panel interview. Your history keeps scores only, not your answers. Status: Live on the App Store (iPhone and iPad); Google Play coming soon. Support: admin@hyremot.app
 - [Hyremo AI](https://hyremo.ai/): AI Receptionist. Answers your business calls from approved knowledge and takes appointment requests, the first role in an AI workforce. Status: Live. Support: support@hyremo.ai
 - [Hyremo Studio](https://www.hyremot.pro/): AI Content & Marketing Studio. Turns one topic or link into a cited SEO blog post for WordPress, a 16:9 YouTube video, a 9:16 vertical short with subtitles, a 5-slide carousel and captions for each platform, written in your brand’s voice. Each client gets its own encrypted workspace. Status: Live. Support: info@melakudigitalinc.com
 - [HeartScene](https://heartscene.netlify.app/): AI Companion Platform. Chat, play, learn and laugh with AI companions: study buddies, comedians and debate partners. 18+. Status: Live (closed beta, adults 18+). Support: support@heartscene.app

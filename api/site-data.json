@@ -102,15 +102,15 @@
       "id": "hyremot-interview",
       "name": "Hyremot Interview",
       "type": "product",
-      "status": "Live on the App Store (iPhone and iPad); Google Play coming soon",
-      "summary": "AI Interview Practice App · iPhone & iPad",
+      "status": "Live on the App Store (iPhone and iPad) and Google Play (Android)",
+      "summary": "AI Interview Practice App · iPhone, iPad & Android",
       "description": "Practise real job interviews out loud with a voice interviewer that asks the questions employers ask, listens to your answers and gives honest, structured feedback. A 14-level path takes you from “Tell me about yourself” to a full panel interview. Your history keeps scores only, not your answers.",
       "features": [
         "AI Voice Interviewer",
         "14-Level Program",
         "Skills Feedback",
         "Job-Matched Questions",
-        "iOS & iPadOS"
+        "iOS & Android"
       ],
       "links": [
         {
@@ -118,12 +118,13 @@
           "url": "https://apps.apple.com/app/id6836757053"
         },
         {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.melakudigital.interviewpractice&referrer=utm_source%3Dmelakudigitalinc.com%26utm_medium%3Dreferral%26utm_campaign%3Dcompany-site"
+        },
+        {
           "label": "Website",
           "url": "https://hyremot.com/"
         }
-      ],
-      "comingSoon": [
-        "Google Play"
       ],
       "support": "admin@hyremot.app"
     },
@@ -326,6 +327,7 @@
     "home": "https://melakudigitalinc.com/",
     "about": "https://melakudigitalinc.com/about.html",
     "contact": "https://melakudigitalinc.com/contact.html",
+    "autoShops": "https://melakudigitalinc.com/ai-receptionist-auto-repair.html",
     "privacy": "https://melakudigitalinc.com/privacy.html",
     "terms": "https://melakudigitalinc.com/terms.html",
     "llms": "https://melakudigitalinc.com/llms.txt",
@@ -334,9 +336,9 @@
   },
   "blog": [
     {
-      "title": "Hyremot Interview Is Live: Practise Job Interviews Out Loud with AI on iPhone",
+      "title": "Hyremot Interview Is Live on iPhone and Android: Practise Job Interviews Out Loud with AI",
       "url": "https://melakudigitalinc.com/blog/hyremot-interview-ai-interview-practice-app.html",
-      "summary": "Hyremot Interview, our AI interview practice app, is now on the App Store: five AI interviewers, 1,128 job titles in 12 fields, 14 levels and a clear review after every interview."
+      "summary": "Hyremot Interview, our AI interview practice app, is now on the App Store and Google Play: five AI interviewers, 1,128 job titles in 12 fields, 14 levels and a clear review after every interview."
     },
     {
       "title": "AI Receptionist for Small Businesses: What It Does, What It Costs, and How to Start",
