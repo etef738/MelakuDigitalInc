@@ -133,7 +133,7 @@ HYREMO BILL — invoicing and billing app for freelancers and small businesses. 
 - Invoices and estimates, time tracking converted into invoices, expense tracking with AI receipt scanning, recurring invoices, payment tracking, multi-currency, and financial reports.
 - Plans: Free ($0/month, up to 3 clients) and Premium ($9.99/month: unlimited clients and invoices, 12+ templates and a custom builder, full dashboard, priority support). No credit card needed to start.
 
-HYREMO STUDIO — AI content and marketing studio. Website: hyremot.pro. Questions: info@melakudigitalinc.com.
+HYREMO STUDIO — AI content and marketing studio. Website: hyremo.pro. Questions: info@melakudigitalinc.com.
 - Turns one topic or link into a cited SEO blog post for WordPress, a 16:9 YouTube video, a 9:16 vertical short with subtitles, a 5-slide Instagram/LinkedIn carousel and captions for each platform.
 - Writes in each brand's own voice; each client has its own encrypted workspace, using the client's own AI keys.
 - It is the content app behind the 4 free content pieces for Hyremo Local founding members.

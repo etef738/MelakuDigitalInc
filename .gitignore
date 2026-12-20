@@ -25,4 +25,4 @@ node_modules/
 
 # Local-only folders (not part of the website)
 _archive/
-Claude outputs/
+_outputs/
