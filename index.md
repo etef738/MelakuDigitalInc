@@ -57,7 +57,7 @@ Turns one topic or link into a cited SEO blog post for WordPress, a 16:9 YouTube
 
 Features: AI Content Agents, SEO Blog Posts, Video & Shorts, Carousels, Brand Voice, Multi-Client Workspaces
 
-Links: [Visit Site](https://www.hyremot.pro/) · Support: info@melakudigitalinc.com
+Links: [Visit Site](https://www.hyremo.pro/) · Support: info@melakudigitalinc.com
 
 ### HeartScene
 
