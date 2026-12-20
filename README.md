@@ -13,7 +13,7 @@ Built and maintained by Etefworkie Melaku · [Portfolio](https://etef738.github.
 The website chat sends each conversation to `api/chat.php`, which calls the Google Gemini API from the server. The browser never sees the API key.
 
 - **Key stays on the server.** The key is read from a PHP file outside `public_html` (`private/gemini-key.php`). If that file has no key, it falls back to the `GEMINI_API_KEY` environment variable. The key is never in this repository and is sent to the API in a request header, not in the URL.
-- **Origin check.** Only `POST` requests coming from the site's own domain (or `localhost` during development) are accepted.
+- **Origin check.** Only `POST` requests whose origin is `melakudigitalinc.com`, `www.melakudigitalinc.com`, `localhost` or `127.0.0.1` are accepted.
 - **Rate limit.** Each visitor can send up to 20 messages per 10 minutes.
 - **Input limits.** The request body is capped, only the latest 20 turns are kept, and each message is cut to 1,000 characters.
 - **Private error logging.** Visitors see a short, friendly error. Full error details go to a log file outside `public_html`.
@@ -52,7 +52,7 @@ The site publishes the same facts in forms that AI agents and tools can read.
 | Hyremo Local | Local business directory for Ontario and Alberta (preview) | [hyremo.online](https://hyremo.online/) |
 | CinMovie | Movie and cinema guide (not released yet) | — |
 
-Client work: [Damot Auto](https://damotauto.ca/) (client website).
+Client work: [Damot Auto](https://damotauto.ca/) and [BARKAN B LTD](https://barkanbltd.ca/) (client websites). This website, [melakudigitalinc.com](https://melakudigitalinc.com/), is also built and run by the company.
 
 ## Tech stack
 
