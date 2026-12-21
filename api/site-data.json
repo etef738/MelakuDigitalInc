@@ -53,7 +53,7 @@
     },
     {
       "name": "Small & Local Businesses",
-      "description": "A website that brings in customers and an AI receptionist that answers the phone, so owners can focus on the work. Clients include Damot Auto."
+      "description": "A website that brings in customers and an AI receptionist that answers the phone, so owners can focus on the work. Clients include Damot Auto and BARKAN B LTD."
     },
     {
       "name": "Education & Personal Productivity",
@@ -272,6 +272,28 @@
       ],
       "comingSoon": [],
       "support": "admin@damotauto.ca"
+    },
+    {
+      "id": "barkan-b",
+      "name": "BARKAN B LTD",
+      "type": "client-work",
+      "status": "Client project (live website)",
+      "summary": "Client Website · Winnipeg",
+      "description": "Logo and website for a Winnipeg commercial cleaning company serving offices, shops and new buildings, with a quote request where visitors pick the areas they need cleaned.",
+      "features": [
+        "Logo Design",
+        "Responsive Website",
+        "Quote Requests",
+        "Business Email Setup"
+      ],
+      "links": [
+        {
+          "label": "Visit Site",
+          "url": "https://barkanbltd.ca/"
+        }
+      ],
+      "comingSoon": [],
+      "support": "admin@barkanbltd.ca"
     },
     {
       "id": "hyremo-local",

@@ -117,11 +117,19 @@ Work: Logo Design, Responsive Website, Business Email Setup, Google Business Pro
 
 Link: [Visit Site](https://damotauto.ca/)
 
+### BARKAN B LTD
+
+Logo and website for a Winnipeg commercial cleaning company serving offices, shops and new buildings, with a quote request where visitors pick the areas they need cleaned.
+
+Work: Logo Design, Responsive Website, Quote Requests, Business Email Setup
+
+Link: [Visit Site](https://barkanbltd.ca/)
+
 ## Who we build for
 
 - **Technology Startups**: From idea to launched product. We scope the first version, build it, and stay on as your engineering team as you grow.
 - **Agencies & SaaS Companies**: Extra engineering capacity under your brand. We work inside your tools and process as a white-label or subcontract team.
-- **Small & Local Businesses**: A website that brings in customers and an AI receptionist that answers the phone, so owners can focus on the work. Clients include Damot Auto.
+- **Small & Local Businesses**: A website that brings in customers and an AI receptionist that answers the phone, so owners can focus on the work. Clients include Damot Auto and BARKAN B LTD.
 - **Education & Personal Productivity**: Tools that help people learn, practise and stay organised: the same thinking behind our own apps, Rhythm Journal and Hyremot Interview.
 
 ## Guides & insights
